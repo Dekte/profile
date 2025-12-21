@@ -13,7 +13,7 @@ export const SITE_CONFIG = {
     status: "Open to Work",
     location: "Blitar, Indonesia", // Used in footer
     email: "dictazaki@gmail.com",
-    avatar: "asset/DSC499.jpg", // Change this URL to your photo
+    avatar: "https://res.cloudinary.com/dwynj78fg/image/upload/v1766282083/DSC499_wmvm54.jpg", // Change this URL to your photo
     bio: {
       title: "Dycta Zaky Firmansyah.txt",
       text: "Saya adalah seorang illustrator, desainer, editor, vidiographer, livestreamer dan juga tukang wifi.",
@@ -72,7 +72,7 @@ export const SITE_CONFIG = {
       id: 1, 
       title: 'Vidio Editor', 
       category: 'Video', 
-      image: 'asset/porto-01.jpg', 
+      image: 'https://res.cloudinary.com/dwynj78fg/image/upload/v1766282084/porto-01_wyjtoz.jpg', 
       description: 'Video editor dan juga production tim dari video Apakah Soeharto layak Jadi Pahlawan?.',
       link: 'https://www.youtube.com/watch?v=ESNmBCkrcAo' 
     },
@@ -80,7 +80,7 @@ export const SITE_CONFIG = {
       id: 2, 
       title: 'Vidio Editor', 
       category: 'Video', 
-      image: 'asset/porto-02.jpg', 
+      image: 'https://res.cloudinary.com/dwynj78fg/image/upload/v1766282083/porto-02_pluy8h.jpg', 
       description: 'Video editor dan juga production tim dari video Stop Kriminalisasi aktivis.',
       link: 'https://www.youtube.com/watch?v=SWm2sM61oDc&t=119s' 
     },
@@ -88,7 +88,7 @@ export const SITE_CONFIG = {
       id: 3, 
       title: 'Book Cover Illustration', 
       category: 'Illustration', 
-      image: 'asset/porto-05.jpg', 
+      image: 'https://res.cloudinary.com/dwynj78fg/image/upload/v1766282084/porto-05_hqtovl.jpg', 
       description: 'Illustrasi Cover Buku untuk Novel karya dee lestari SUPERNOVA(Contest Design) .',
       link: 'https://www.instagram.com/p/CtMC1WkxvQX/?img_index=1' 
     },
@@ -96,7 +96,7 @@ export const SITE_CONFIG = {
       id: 4, 
       title: 'Desain Package', 
       category: 'Illustration', 
-      image: 'asset/porto-04.jpg', 
+      image: 'https://res.cloudinary.com/dwynj78fg/image/upload/v1766282084/porto-04_q9let1.jpg', 
       description: 'Illustration desain packaging krupuk udang untuk FINNA (Contest Design) .',
       link: 'https://www.instagram.com/p/DMlC-r1y1gy/?img_index=1' 
     },
